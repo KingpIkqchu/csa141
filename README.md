@@ -17,7 +17,6 @@ Bhavya Driver, Dylan Navigator
 1. If statements for replay and quit
 2. Traps
 3. Score Implementation
-4. Input Validation
 
 Friday - 
 1. More Score Implementation

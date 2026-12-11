@@ -20,4 +20,5 @@ Bhavya Driver, Dylan Navigator
 4. Input Validation
 
 Friday - 
-1. Film Video
+1. More Score Implementation
+2. Film Video

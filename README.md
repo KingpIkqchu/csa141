@@ -18,6 +18,9 @@ Bhavya Driver, Dylan Navigator
 2. Traps
 3. Score Implementation
 
-Friday - 
+Friday -
+Dylan Driver, Bhavya Navigator
 1. More Score Implementation
-2. Film Video
+
+Monday - 
+1. Film Video 

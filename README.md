@@ -23,4 +23,5 @@ Dylan Driver, Bhavya Navigator
 1. More Score Implementation
 
 Monday - 
-1. Film Video 
+1. Film Video
+VIDEO LINK: https://drive.google.com/file/d/1QTo7gtsS7CX0hS4ArOPVmde5qqqvFa2m/view?usp=sharing
